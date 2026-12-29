@@ -34,6 +34,20 @@ python3 -m unittest test_history -v
 
 运行模型时通过 `run.py --puzzles` 显式选择 HX 题号。[题目索引、完整命令与评分方法](history/README.md) 包含逐题的历史遮蔽结果。默认运行、原版证书和已有基线仍覆盖 h01–h09 共 9 题、34 个隐藏世界。
 
+## 可选题组 · [极限斩杀九题](maxlethal/README.md)
+
+[MX01–MX09](maxlethal/README.md) 包含 **9 道题、12 个世界**：6 道单世界题，3 道奥秘两界题（对方 1 个奥秘是法术反制或 Null Ward 二选一）。敌方血量恰好等于本回合能保证打出的最高输出，考察精确计算与结算顺序，例如伤害次数、亡语结算次序、双边疲劳、光环站位，以及两界题里该用哪张牌探路、何时探路（MX02 先扔硬币必败）。证明由仓库的开环验证器与记忆化的自适应搜索给出：单世界题为"敌方多 1 点血即无解 + 手牌必用 + 自然走法必败"，三道两界题另有"保证上限 + 不存在固定走法通吃两界"（[certificate.json](maxlethal/certificate.json)）。
+
+```bash
+python3 player.py MX03
+python3 verifier.py --maxlethal
+python3 -m unittest test_maxlethal -v
+```
+
+运行模型时同样通过 `run.py --puzzles` 显式选择 MX 题号。默认运行、原版证书和已有基线仍只覆盖 h01–h09。
+
+[极限斩杀加难版 MH01–MH09](maxlethal/hard/README.md) 为每道 MX 题增加奥秘分支和手牌选择，附每个首步的保证伤害及自动回放评分脚本。
+
 ## 工具接口（`player.py`）
 
 1. `view_board()`：查看当前场面（含站位 `pos`、不含隐藏 `play_order`/`deck`/`secrets`）、手牌与精确 `legal_moves`。

@@ -10,7 +10,7 @@ import sys
 
 from engine import Game, RULES, _CARDS, board, legal_moves, step
 from player import READ_ONLY_TOOLS, execute_tool
-from puzzles import HISTORY_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
+from puzzles import HARD_IDS, HISTORY_IDS, MAXLETHAL_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
 from history.validation import blind_value, compatible_orders
 
 
@@ -829,8 +829,16 @@ def verify_all(puzzle_ids=None):
 def main(argv=()):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--history', action='store_true', help='Verify just the optional HX suite.')
+    parser.add_argument('--maxlethal', action='store_true', help='Verify just the optional MX suite.')
+    parser.add_argument('--hard', action='store_true', help='Verify the harder MH variants.')
     args = parser.parse_args(argv)
-    certificate = verify_all(HISTORY_IDS if args.history else PUZZLE_IDS)
+    if args.hard:
+        selected = HARD_IDS
+    elif args.maxlethal:
+        selected = MAXLETHAL_IDS
+    else:
+        selected = HISTORY_IDS if args.history else PUZZLE_IDS
+    certificate = verify_all(selected)
     print(json.dumps(certificate, indent=2, sort_keys=True))
     return 0 if certificate['passed'] else 1
 

@@ -1,0 +1,65 @@
+{
+  "hp": 52,
+  "paths": [
+    [
+      "play h29 Inner Rage -> f26",
+      "play h30 Chrono Spark -> f26",
+      "attack f26 -> e22",
+      "attack f28 -> enemy hero",
+      "play h27 The Coin",
+      "play h25 Whirlwind",
+      "play h31 Windfury -> f24",
+      "play h32 Soul Ledger",
+      "attack f24 -> enemy hero",
+      "attack f24 -> enemy hero"
+    ],
+    [
+      "play h29 Inner Rage -> f26",
+      "attack f26 -> enemy hero",
+      "attack f28 -> enemy hero",
+      "play h30 Chrono Spark -> f34",
+      "play h25 Whirlwind",
+      "play h27 The Coin",
+      "play h31 Windfury -> f24",
+      "play h32 Soul Ledger",
+      "attack f24 -> enemy hero",
+      "attack f24 -> enemy hero"
+    ],
+    [
+      "play h29 Inner Rage -> f26",
+      "attack f26 -> enemy hero",
+      "attack f28 -> enemy hero",
+      "play h27 The Coin",
+      "play h30 Chrono Spark -> f34",
+      "play h25 Whirlwind",
+      "play h31 Windfury -> f24",
+      "play h32 Soul Ledger",
+      "attack f24 -> enemy hero",
+      "attack f24 -> enemy hero"
+    ]
+  ],
+  "states": 396523,
+  "scores": {
+    "play h25 Whirlwind": 32,
+    "play h27 The Coin": 47,
+    "play h29 Inner Rage -> f24": 37,
+    "play h29 Inner Rage -> f26": 52,
+    "play h29 Inner Rage -> f28": 28,
+    "play h29 Inner Rage -> e22": 44,
+    "play h30 Chrono Spark -> f24": 33,
+    "play h30 Chrono Spark -> f26": 50,
+    "play h30 Chrono Spark -> f28": 30,
+    "play h30 Chrono Spark -> e22": 44,
+    "play h31 Windfury -> f24": 35,
+    "play h31 Windfury -> f26": 27,
+    "play h31 Windfury -> f28": 30,
+    "play h31 Windfury -> e22": 27,
+    "play h32 Soul Ledger": 43,
+    "attack f24 -> e22": 13,
+    "attack f24 -> enemy hero": 16,
+    "attack f26 -> e22": 28,
+    "attack f26 -> enemy hero": 30,
+    "attack f28 -> e22": 26,
+    "attack f28 -> enemy hero": 26
+  }
+}

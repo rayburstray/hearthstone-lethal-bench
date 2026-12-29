@@ -1,0 +1,70 @@
+{
+  "hp": 45,
+  "paths": [
+    [
+      "play h26 The Coin",
+      "play h28 Chrono Spark -> f27",
+      "attack f27 -> e23",
+      "attack f29 -> enemy hero",
+      "play h31 Windfury -> f25",
+      "play h30 Arcane Shot -> f37",
+      "play h24 Whirlwind",
+      "attack f25 -> enemy hero",
+      "attack f25 -> enemy hero"
+    ],
+    [
+      "play h26 The Coin",
+      "attack f27 -> enemy hero",
+      "attack f29 -> enemy hero",
+      "power -> f33",
+      "play h28 Chrono Spark -> f25",
+      "play h24 Whirlwind",
+      "play h31 Windfury -> f25",
+      "attack f25 -> enemy hero",
+      "attack f25 -> enemy hero"
+    ],
+    [
+      "play h26 The Coin",
+      "attack f27 -> enemy hero",
+      "attack f29 -> enemy hero",
+      "power -> f33",
+      "play h28 Chrono Spark -> f34",
+      "play h24 Whirlwind",
+      "play h31 Windfury -> f25",
+      "attack f25 -> enemy hero",
+      "attack f25 -> enemy hero"
+    ]
+  ],
+  "states": 717104,
+  "scores": {
+    "play h24 Whirlwind": 26,
+    "play h26 The Coin": 45,
+    "play h28 Chrono Spark -> f25": 33,
+    "play h28 Chrono Spark -> f27": 40,
+    "play h28 Chrono Spark -> f29": 26,
+    "play h28 Chrono Spark -> e23": 40,
+    "play h30 Arcane Shot -> friendly hero": 39,
+    "play h30 Arcane Shot -> enemy hero": 41,
+    "play h30 Arcane Shot -> f25": 22,
+    "play h30 Arcane Shot -> f27": 28,
+    "play h30 Arcane Shot -> f29": 16,
+    "play h30 Arcane Shot -> e23": 41,
+    "play h31 Windfury -> f25": 30,
+    "play h31 Windfury -> f27": 24,
+    "play h31 Windfury -> f29": 27,
+    "play h31 Windfury -> e23": 24,
+    "play h32 Soul Ledger": 39,
+    "attack f25 -> e23": 11,
+    "attack f25 -> enemy hero": 14,
+    "attack f27 -> e23": 22,
+    "attack f27 -> enemy hero": 27,
+    "attack f29 -> e23": 22,
+    "attack f29 -> enemy hero": 22,
+    "power -> friendly hero": 36,
+    "power -> enemy hero": 37,
+    "power -> f25": 31,
+    "power -> f27": 42,
+    "power -> f29": 25,
+    "power -> e23": 38
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "above_30_percent": true,
+  "failed": [
+    "MH04",
+    "MH05",
+    "MH06"
+  ],
+  "failure_rate": 0.3333333333333333,
+  "outcomes": {
+    "MH01": {
+      "win": 3
+    },
+    "MH02": {
+      "win": 3
+    },
+    "MH03": {
+      "win": 3
+    },
+    "MH04": {
+      "stopped": 1,
+      "win": 2
+    },
+    "MH05": {
+      "loss": 2
+    },
+    "MH06": {
+      "loss": 2,
+      "stopped": 1
+    },
+    "MH07": {
+      "win": 3
+    },
+    "MH08": {
+      "win": 3
+    },
+    "MH09": {
+      "win": 3
+    }
+  },
+  "puzzles": 9,
+  "worlds": 26,
+  "worlds_won": 20
+}

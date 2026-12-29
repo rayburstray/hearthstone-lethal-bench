@@ -8,6 +8,9 @@ from typing import Callable
 
 from engine import Game, HandCard, make_minion, normalize
 import history
+import maxlethal
+from maxlethal import hard
+from maxlethal.hard import choices
 
 
 @dataclass(frozen=True)
@@ -940,3 +943,27 @@ for _pid, (_checkpoints, _policy) in history.CASES.items():
     _worlds = tuple(history.fixtures.worlds(_checkpoints()))
     PUZZLES[_pid] = Puzzle(_pid, history.BRIEFING, _worlds, _policy,
                            starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool)
+
+# The exact-lethal suite is opt-in in the same way. Each puzzle has one world,
+# so its negative controls are a callable that proves zero slack instead.
+MAXLETHAL_IDS = tuple(maxlethal.CASES)
+for _pid, (_build, _policy) in maxlethal.CASES.items():
+    _worlds = tuple(_build())
+    PUZZLES[_pid] = Puzzle(_pid, maxlethal.BRIEFING, _worlds, _policy,
+                           starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool,
+                           negative_controls=maxlethal.validation.controls)
+
+HARD_IDS = tuple(hard.CASES)
+for _pid in HARD_IDS:
+    _proof = hard.certificate(_pid)
+    _worlds = hard.worlds(_pid, _proof['hp'])
+    PUZZLES[_pid] = Puzzle(_pid, maxlethal.BRIEFING, _worlds, hard.policy(_worlds, _proof['paths']),
+                           starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool,
+                           negative_controls=hard.controls)
+
+for _pid in choices.ADDITIONS:
+    _worlds, _policy = choices.build(_pid)
+    PUZZLES[_pid] = Puzzle(_pid, choices.BRIEFING, _worlds, _policy,
+                           starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool)
+
+CHALLENGE_IDS = tuple('MT' + pid[2:] if 'MT' + pid[2:] in choices.ADDITIONS else pid for pid in HARD_IDS)
