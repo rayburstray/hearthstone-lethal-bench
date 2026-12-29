@@ -1,0 +1,228 @@
+{
+  "overall": {
+    "all_won": true,
+    "outcome_counts": {
+      "win": 3
+    },
+    "request_count": 22,
+    "tool_calls": {
+      "act": 19,
+      "card_info": 17,
+      "view_board": 1,
+      "view_decklist": 1,
+      "view_history": 1,
+      "view_rules": 7
+    },
+    "usage": {
+      "completion_tokens": 8354,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 6694,
+        "rejected_prediction_tokens": 0
+      },
+      "cost": 0,
+      "opencode": {
+        "allowance": 0.012537430000000002,
+        "list_cost": 0.020895739999999996,
+        "tokens": {
+          "cache_read": 278272,
+          "cache_write_1h": 0,
+          "cache_write_5m": 0,
+          "input": 30671,
+          "output": 8354,
+          "reasoning": 6694
+        }
+      },
+      "prompt_tokens": 308943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 278272
+      },
+      "total_tokens": 317297
+    },
+    "world_count": 3
+  },
+  "puzzles": {
+    "MT08": {
+      "all_won": true,
+      "branches": {
+        "w000": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 7
+          },
+          "trace": "MT08-w000.jsonl",
+          "usage": {
+            "completion_tokens": 7036,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 5872,
+              "rejected_prediction_tokens": 0
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.009012889999999999,
+              "list_cost": 0.015021510000000002,
+              "tokens": {
+                "cache_read": 112384,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 19680,
+                "output": 7036,
+                "reasoning": 5872
+              }
+            },
+            "prompt_tokens": 132064,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 112384
+            },
+            "total_tokens": 139100
+          }
+        },
+        "w001": {
+          "calls": 11,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 8,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 7
+          },
+          "trace": "MT08-w001.jsonl",
+          "usage": {
+            "completion_tokens": 6635,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 5472,
+              "rejected_prediction_tokens": 0
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.0074860099999999995,
+              "list_cost": 0.012476690000000002,
+              "tokens": {
+                "cache_read": 112896,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 12791,
+                "output": 6635,
+                "reasoning": 5472
+              }
+            },
+            "prompt_tokens": 125687,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 112896
+            },
+            "total_tokens": 132322
+          }
+        },
+        "w002": {
+          "calls": 10,
+          "outcome": "win",
+          "tool_calls": {
+            "act": 7,
+            "card_info": 17,
+            "view_board": 1,
+            "view_decklist": 1,
+            "view_history": 1,
+            "view_rules": 7
+          },
+          "trace": "MT08-w002.jsonl",
+          "usage": {
+            "completion_tokens": 6701,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 5578,
+              "rejected_prediction_tokens": 0
+            },
+            "cost": 0,
+            "opencode": {
+              "allowance": 0.00752871,
+              "list_cost": 0.012547860000000003,
+              "tokens": {
+                "cache_read": 97408,
+                "cache_write_1h": 0,
+                "cache_write_5m": 0,
+                "input": 13074,
+                "output": 6701,
+                "reasoning": 5578
+              }
+            },
+            "prompt_tokens": 110482,
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_write_tokens": 0,
+              "cached_tokens": 97408
+            },
+            "total_tokens": 117183
+          }
+        }
+      },
+      "outcome_counts": {
+        "win": 3
+      },
+      "request_count": 22,
+      "tool_calls": {
+        "act": 19,
+        "card_info": 17,
+        "view_board": 1,
+        "view_decklist": 1,
+        "view_history": 1,
+        "view_rules": 7
+      },
+      "usage": {
+        "completion_tokens": 8354,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 6694,
+          "rejected_prediction_tokens": 0
+        },
+        "cost": 0,
+        "opencode": {
+          "allowance": 0.012537430000000002,
+          "list_cost": 0.020895739999999996,
+          "tokens": {
+            "cache_read": 278272,
+            "cache_write_1h": 0,
+            "cache_write_5m": 0,
+            "input": 30671,
+            "output": 8354,
+            "reasoning": 6694
+          }
+        },
+        "prompt_tokens": 308943,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_creation_input_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 278272
+        },
+        "total_tokens": 317297
+      },
+      "world_count": 3
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "puzzles": {
+    "MH01": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 10,
+      "negative_controls": {
+        "maximin": {
+          "damage": 52,
+          "passed": true,
+          "states": 396523,
+          "winning_openers": [
+            "play h29 Inner Rage -> f26"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 3,
+      "reference_trace_lengths": {
+        "w000": 10,
+        "w001": 10,
+        "w002": 10
+      },
+      "root_legal_move_count": 22,
+      "world_count": 3
+    },
+    "MH02": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 9,
+      "negative_controls": {
+        "maximin": {
+          "damage": 36,
+          "passed": true,
+          "states": 3318834,
+          "winning_openers": [
+            "play h26 The Coin",
+            "play h30 Arcane Shot -> e23",
+            "play h31 Inner Rage -> f25"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 2,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 10,
+        "w002": 10
+      },
+      "root_legal_move_count": 30,
+      "world_count": 3
+    },
+    "MH03": {
+      "max_reference_steps": 7,
+      "min_reference_steps": 5,
+      "negative_controls": {
+        "maximin": {
+          "damage": 14,
+          "passed": true,
+          "states": 295926,
+          "winning_openers": [
+            "play h32 Arcane Shot -> enemy hero",
+            "play h32 Arcane Shot -> e30",
+            "play h32 Arcane Shot -> e31",
+            "play h33 Chrono Spark -> f26",
+            "play h33 Chrono Spark -> f29",
+            "play h33 Chrono Spark -> e24",
+            "play h33 Chrono Spark -> e27",
+            "play h33 Chrono Spark -> e30",
+            "play h33 Chrono Spark -> e31",
+            "play h34 Inner Rage -> f26",
+            "play h34 Inner Rage -> f29",
+            "play h34 Inner Rage -> e24",
+            "play h34 Inner Rage -> e27",
+            "play h34 Inner Rage -> e30",
+            "play h34 Inner Rage -> e31",
+            "play h35 The Coin",
+            "attack f26 -> e30",
+            "attack f26 -> e31",
+            "attack f29 -> e30",
+            "attack f29 -> e31",
+            "power"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 4,
+      "reference_trace_lengths": {
+        "w000": 7,
+        "w001": 7,
+        "w002": 5
+      },
+      "root_legal_move_count": 34,
+      "world_count": 3
+    },
+    "MH04": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 9,
+      "negative_controls": {
+        "maximin": {
+          "damage": 45,
+          "passed": true,
+          "states": 717104,
+          "winning_openers": [
+            "play h26 The Coin"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 4,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 9,
+        "w002": 9
+      },
+      "root_legal_move_count": 30,
+      "world_count": 3
+    },
+    "MH05": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 10,
+      "negative_controls": {
+        "maximin": {
+          "damage": 17,
+          "passed": true,
+          "states": 1687014,
+          "winning_openers": [
+            "play h25 Bluegill Warrior @ 1",
+            "play h27 Stonetusk Boar @ 0",
+            "play h27 Stonetusk Boar @ 2"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 3,
+      "reference_trace_lengths": {
+        "w000": 10,
+        "w001": 10
+      },
+      "root_legal_move_count": 24,
+      "world_count": 2
+    },
+    "MH06": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 10,
+      "negative_controls": {
+        "maximin": {
+          "damage": 36,
+          "passed": true,
+          "states": 6055650,
+          "winning_openers": [
+            "power -> f27"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 3,
+      "reference_trace_lengths": {
+        "w000": 10,
+        "w001": 10,
+        "w002": 10
+      },
+      "root_legal_move_count": 30,
+      "world_count": 3
+    },
+    "MH07": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 9,
+      "negative_controls": {
+        "maximin": {
+          "damage": 25,
+          "passed": true,
+          "states": 1674004,
+          "winning_openers": [
+            "play h35 Silence -> e23"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 8,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 9,
+        "w002": 9
+      },
+      "root_legal_move_count": 45,
+      "world_count": 3
+    },
+    "MH08": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "maximin": {
+          "damage": 6,
+          "passed": true,
+          "states": 732399,
+          "winning_openers": [
+            "play h21 Stonetusk Boar @ 0",
+            "play h23 Wolfrider @ 0",
+            "play h28 Chrono Spark -> e22",
+            "play h28 Chrono Spark -> e24",
+            "play h28 Chrono Spark -> e25",
+            "power -> e22"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 3,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 8,
+        "w002": 8
+      },
+      "root_legal_move_count": 20,
+      "world_count": 3
+    },
+    "MH09": {
+      "max_reference_steps": 10,
+      "min_reference_steps": 10,
+      "negative_controls": {
+        "maximin": {
+          "damage": 14,
+          "passed": true,
+          "states": 94945,
+          "winning_openers": [
+            "play h28 Chrono Spark -> e24"
+          ]
+        }
+      },
+      "passed": true,
+      "public_fork_count": 8,
+      "reference_trace_lengths": {
+        "w000": 10,
+        "w001": 10,
+        "w002": 10
+      },
+      "root_legal_move_count": 19,
+      "world_count": 3
+    }
+  }
+}

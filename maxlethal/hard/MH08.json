@@ -1,0 +1,58 @@
+{
+  "hp": 6,
+  "paths": [
+    [
+      "play h21 Stonetusk Boar @ 0",
+      "play h23 Wolfrider @ 0",
+      "play h28 Chrono Spark -> e22",
+      "play h20 Betrayal -> e24",
+      "play h26 Abusive Sergeant @ 0 -> f30",
+      "play h27 Windfury -> f30",
+      "attack f29 -> e22",
+      "attack f30 -> enemy hero",
+      "attack f30 -> enemy hero"
+    ],
+    [
+      "play h21 Stonetusk Boar @ 0",
+      "play h23 Wolfrider @ 0",
+      "play h28 Chrono Spark -> e22",
+      "play h20 Betrayal -> e24",
+      "play h27 Windfury -> f30",
+      "attack f29 -> enemy hero",
+      "attack f30 -> enemy hero",
+      "attack f30 -> enemy hero"
+    ],
+    [
+      "play h21 Stonetusk Boar @ 0",
+      "play h20 Betrayal -> e24",
+      "play h23 Wolfrider @ 0",
+      "play h26 Abusive Sergeant @ 0 -> f31",
+      "play h27 Windfury -> f31",
+      "attack f29 -> e22",
+      "attack f31 -> enemy hero",
+      "attack f31 -> enemy hero"
+    ]
+  ],
+  "states": 732399,
+  "scores": {
+    "play h20 Betrayal -> e22": 1,
+    "play h20 Betrayal -> e24": 1,
+    "play h20 Betrayal -> e25": 1,
+    "play h21 Stonetusk Boar @ 0": 6,
+    "play h23 Wolfrider @ 0": 6,
+    "play h26 Abusive Sergeant @ 0 -> e22": 3,
+    "play h26 Abusive Sergeant @ 0 -> e24": 3,
+    "play h26 Abusive Sergeant @ 0 -> e25": 3,
+    "play h27 Windfury -> e22": 3,
+    "play h27 Windfury -> e24": 3,
+    "play h27 Windfury -> e25": 3,
+    "play h28 Chrono Spark -> e22": 6,
+    "play h28 Chrono Spark -> e24": 6,
+    "play h28 Chrono Spark -> e25": 6,
+    "power -> friendly hero": 3,
+    "power -> enemy hero": 4,
+    "power -> e22": 6,
+    "power -> e24": 3,
+    "power -> e25": 3
+  }
+}

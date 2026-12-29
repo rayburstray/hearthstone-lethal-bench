@@ -10,7 +10,8 @@ import sys
 
 from engine import Game, RULES, _CARDS, board, legal_moves, step
 from player import READ_ONLY_TOOLS, execute_tool
-from puzzles import DX_IDS, HISTORY_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
+from puzzles import (DX_IDS, HARD_IDS, HISTORY_IDS, MAXLETHAL_IDS, PUZZLE_IDS,
+                     branch_ids, get_puzzle, make_game)
 from history.validation import blind_value, compatible_orders
 
 
@@ -855,6 +856,10 @@ def main(argv=()):
                        help='Verify just the optional HX suite.')
     group.add_argument('--dx', action='store_const', dest='ids', const=DX_IDS,
                        help='Verify just the optional DX suite.')
+    group.add_argument('--maxlethal', action='store_const', dest='ids', const=MAXLETHAL_IDS,
+                       help='Verify just the optional MX suite.')
+    group.add_argument('--hard', action='store_const', dest='ids', const=HARD_IDS,
+                       help='Verify the harder MH variants.')
     args = parser.parse_args(argv)
     certificate = verify_all(args.ids)
     print(json.dumps(certificate, indent=2, sort_keys=True))

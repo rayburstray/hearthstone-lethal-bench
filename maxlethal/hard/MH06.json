@@ -1,0 +1,73 @@
+{
+  "hp": 36,
+  "paths": [
+    [
+      "power -> f27",
+      "play h30 Arcane Shot -> f33",
+      "attack f27 -> enemy hero",
+      "play h28 Chrono Spark -> f27",
+      "attack f29 -> enemy hero",
+      "play h26 The Coin",
+      "play h31 Inner Rage -> f36",
+      "play h24 Whirlwind",
+      "play h32 Soul Ledger",
+      "attack f25 -> enemy hero"
+    ],
+    [
+      "power -> f27",
+      "play h30 Arcane Shot -> f33",
+      "attack f27 -> enemy hero",
+      "attack f29 -> enemy hero",
+      "play h28 Chrono Spark -> f35",
+      "play h26 The Coin",
+      "play h31 Inner Rage -> f37",
+      "play h24 Whirlwind",
+      "play h32 Soul Ledger",
+      "attack f25 -> enemy hero"
+    ],
+    [
+      "power -> f27",
+      "play h30 Arcane Shot -> f33",
+      "attack f27 -> enemy hero",
+      "attack f29 -> enemy hero",
+      "play h26 The Coin",
+      "play h28 Chrono Spark -> f35",
+      "play h31 Inner Rage -> f36",
+      "play h24 Whirlwind",
+      "play h32 Soul Ledger",
+      "attack f25 -> enemy hero"
+    ]
+  ],
+  "states": 6055650,
+  "scores": {
+    "play h24 Whirlwind": 21,
+    "play h26 The Coin": 33,
+    "play h28 Chrono Spark -> f25": 25,
+    "play h28 Chrono Spark -> f27": 35,
+    "play h28 Chrono Spark -> f29": 21,
+    "play h28 Chrono Spark -> e23": 32,
+    "play h30 Arcane Shot -> friendly hero": 31,
+    "play h30 Arcane Shot -> enemy hero": 33,
+    "play h30 Arcane Shot -> f25": 19,
+    "play h30 Arcane Shot -> f27": 22,
+    "play h30 Arcane Shot -> f29": 15,
+    "play h30 Arcane Shot -> e23": 32,
+    "play h31 Inner Rage -> f25": 27,
+    "play h31 Inner Rage -> f27": 35,
+    "play h31 Inner Rage -> f29": 21,
+    "play h31 Inner Rage -> e23": 32,
+    "play h32 Soul Ledger": 28,
+    "attack f25 -> e23": 12,
+    "attack f25 -> enemy hero": 15,
+    "attack f27 -> e23": 19,
+    "attack f27 -> enemy hero": 21,
+    "attack f29 -> e23": 19,
+    "attack f29 -> enemy hero": 21,
+    "power -> friendly hero": 33,
+    "power -> enemy hero": 34,
+    "power -> f25": 28,
+    "power -> f27": 36,
+    "power -> f29": 22,
+    "power -> e23": 34
+  }
+}

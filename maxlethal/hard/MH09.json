@@ -1,0 +1,63 @@
+{
+  "hp": 14,
+  "paths": [
+    [
+      "play h28 Chrono Spark -> e24",
+      "play h22 Echo Rune",
+      "play h25 Frostbolt -> enemy hero",
+      "play h27 Windfury -> f23",
+      "play h21 Mirror Shard -> f23",
+      "attack f23 -> enemy hero",
+      "attack f23 -> enemy hero",
+      "play h26 Inner Rage -> f23",
+      "attack f29 -> enemy hero",
+      "attack f29 -> e24"
+    ],
+    [
+      "play h28 Chrono Spark -> e24",
+      "play h22 Echo Rune",
+      "play h25 Frostbolt -> enemy hero",
+      "play h27 Windfury -> f23",
+      "play h21 Mirror Shard -> f23",
+      "attack f23 -> enemy hero",
+      "attack f23 -> enemy hero",
+      "play h26 Inner Rage -> f23",
+      "attack f30 -> enemy hero",
+      "attack f30 -> e24",
+      "power -> enemy hero"
+    ],
+    [
+      "play h28 Chrono Spark -> e24",
+      "play h21 Mirror Shard -> f23",
+      "play h22 Echo Rune",
+      "play h25 Frostbolt -> enemy hero",
+      "play h27 Windfury -> f23",
+      "attack f29 -> enemy hero",
+      "attack f23 -> enemy hero",
+      "attack f23 -> enemy hero",
+      "play h26 Inner Rage -> f23",
+      "power -> enemy hero"
+    ]
+  ],
+  "states": 94945,
+  "scores": {
+    "play h21 Mirror Shard -> f23": 12,
+    "play h22 Echo Rune": 13,
+    "play h25 Frostbolt -> friendly hero": 11,
+    "play h25 Frostbolt -> enemy hero": 12,
+    "play h25 Frostbolt -> f23": 3,
+    "play h25 Frostbolt -> e24": 11,
+    "play h26 Inner Rage -> f23": 6,
+    "play h26 Inner Rage -> e24": 13,
+    "play h27 Windfury -> f23": 12,
+    "play h27 Windfury -> e24": 12,
+    "play h28 Chrono Spark -> f23": 6,
+    "play h28 Chrono Spark -> e24": 14,
+    "attack f23 -> e24": 6,
+    "attack f23 -> enemy hero": 6,
+    "power -> friendly hero": 12,
+    "power -> enemy hero": 13,
+    "power -> f23": 5,
+    "power -> e24": 12
+  }
+}

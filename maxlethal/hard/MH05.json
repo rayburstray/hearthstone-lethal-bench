@@ -1,0 +1,55 @@
+{
+  "hp": 17,
+  "paths": [
+    [
+      "play h25 Bluegill Warrior @ 1",
+      "play h27 Stonetusk Boar @ 0",
+      "attack f30 -> e22",
+      "attack f31 -> enemy hero",
+      "attack f24 -> enemy hero",
+      "attack f26 -> enemy hero",
+      "play h23 Wolfrider @ 1",
+      "play h29 Windfury -> f32",
+      "attack f32 -> enemy hero",
+      "attack f32 -> enemy hero"
+    ],
+    [
+      "play h25 Bluegill Warrior @ 1",
+      "play h27 Stonetusk Boar @ 0",
+      "attack f30 -> e22",
+      "attack f32 -> enemy hero",
+      "attack f24 -> enemy hero",
+      "attack f26 -> enemy hero",
+      "play h23 Wolfrider @ 2",
+      "play h29 Windfury -> f33",
+      "attack f33 -> enemy hero",
+      "attack f33 -> enemy hero"
+    ]
+  ],
+  "states": 1687014,
+  "scores": {
+    "play h23 Wolfrider @ 0": 15,
+    "play h23 Wolfrider @ 1": 15,
+    "play h23 Wolfrider @ 2": 13,
+    "play h25 Bluegill Warrior @ 0": 13,
+    "play h25 Bluegill Warrior @ 1": 17,
+    "play h25 Bluegill Warrior @ 2": 13,
+    "play h27 Stonetusk Boar @ 0": 17,
+    "play h27 Stonetusk Boar @ 1": 15,
+    "play h27 Stonetusk Boar @ 2": 17,
+    "play h28 Crazed Alchemist @ 0 -> f24": 14,
+    "play h28 Crazed Alchemist @ 0 -> f26": 11,
+    "play h28 Crazed Alchemist @ 0 -> e22": 11,
+    "play h28 Crazed Alchemist @ 1 -> f24": 3,
+    "play h28 Crazed Alchemist @ 1 -> f26": 7,
+    "play h28 Crazed Alchemist @ 1 -> e22": 10,
+    "play h28 Crazed Alchemist @ 2 -> f24": 14,
+    "play h28 Crazed Alchemist @ 2 -> f26": 11,
+    "play h28 Crazed Alchemist @ 2 -> e22": 11,
+    "play h29 Windfury -> f24": 12,
+    "play h29 Windfury -> f26": 15,
+    "play h29 Windfury -> e22": 11,
+    "attack f24 -> e22": 8,
+    "attack f26 -> e22": 10
+  }
+}

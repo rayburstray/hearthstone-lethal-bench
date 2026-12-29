@@ -1,0 +1,66 @@
+{
+  "hp": 14,
+  "paths": [
+    [
+      "play h32 Arcane Shot -> enemy hero",
+      "play h25 Defile",
+      "play h33 Chrono Spark -> e31",
+      "play h35 The Coin",
+      "attack f29 -> enemy hero",
+      "play h34 Inner Rage -> f29",
+      "play h28 Soul Ledger"
+    ],
+    [
+      "play h32 Arcane Shot -> enemy hero",
+      "play h25 Defile",
+      "play h33 Chrono Spark -> f29",
+      "play h34 Inner Rage -> e31",
+      "play h28 Soul Ledger",
+      "play h35 The Coin",
+      "attack f29 -> enemy hero"
+    ],
+    [
+      "play h32 Arcane Shot -> enemy hero",
+      "play h25 Defile",
+      "play h33 Chrono Spark -> f29",
+      "play h34 Inner Rage -> e31",
+      "play h28 Soul Ledger"
+    ]
+  ],
+  "states": 295926,
+  "scores": {
+    "play h25 Defile": 12,
+    "play h28 Soul Ledger": 7,
+    "play h32 Arcane Shot -> friendly hero": 11,
+    "play h32 Arcane Shot -> enemy hero": 14,
+    "play h32 Arcane Shot -> f23": 11,
+    "play h32 Arcane Shot -> f26": 11,
+    "play h32 Arcane Shot -> f29": 11,
+    "play h32 Arcane Shot -> e24": 11,
+    "play h32 Arcane Shot -> e27": 11,
+    "play h32 Arcane Shot -> e30": 14,
+    "play h32 Arcane Shot -> e31": 14,
+    "play h33 Chrono Spark -> f23": 13,
+    "play h33 Chrono Spark -> f26": 14,
+    "play h33 Chrono Spark -> f29": 14,
+    "play h33 Chrono Spark -> e24": 14,
+    "play h33 Chrono Spark -> e27": 14,
+    "play h33 Chrono Spark -> e30": 14,
+    "play h33 Chrono Spark -> e31": 14,
+    "play h34 Inner Rage -> f23": 13,
+    "play h34 Inner Rage -> f26": 14,
+    "play h34 Inner Rage -> f29": 14,
+    "play h34 Inner Rage -> e24": 14,
+    "play h34 Inner Rage -> e27": 14,
+    "play h34 Inner Rage -> e30": 14,
+    "play h34 Inner Rage -> e31": 14,
+    "play h35 The Coin": 14,
+    "attack f23 -> e30": 13,
+    "attack f23 -> e31": 13,
+    "attack f26 -> e30": 14,
+    "attack f26 -> e31": 14,
+    "attack f29 -> e30": 14,
+    "attack f29 -> e31": 14,
+    "power": 14
+  }
+}

@@ -73,7 +73,9 @@ class DXTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()), patch.object(run, 'run', return_value={}) as invoke:
             run.main(['--out', 'unused'])
             self.assertEqual(tuple(invoke.call_args.args[1]), puzzles.PUZZLE_IDS)
-        for flags, ids in [([], puzzles.PUZZLE_IDS), (['--history'], puzzles.HISTORY_IDS), (['--dx'], puzzles.DX_IDS)]:
+        for flags, ids in [([], puzzles.PUZZLE_IDS), (['--history'], puzzles.HISTORY_IDS),
+                           (['--dx'], puzzles.DX_IDS), (['--maxlethal'], puzzles.MAXLETHAL_IDS),
+                           (['--hard'], puzzles.HARD_IDS)]:
             with redirect_stdout(io.StringIO()) as output, patch.object(verifier, 'verify_puzzle', return_value={'passed': True}):
                 self.assertEqual(verifier.main(flags), 0)
                 self.assertEqual(set(json.loads(output.getvalue())['puzzles']), set(ids))

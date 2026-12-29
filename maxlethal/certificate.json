@@ -1,0 +1,265 @@
+{
+  "passed": true,
+  "puzzles": {
+    "MX01": {
+      "max_reference_steps": 6,
+      "min_reference_steps": 6,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 3,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 29,
+          "passed": true,
+          "shortest_line": 6,
+          "winning_lines": 3
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 6
+      },
+      "root_legal_move_count": 13,
+      "world_count": 1
+    },
+    "MX02": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "adaptive_required": {
+          "guarantee": 31,
+          "passed": true,
+          "per_world_ceiling": {
+            "Counterspell": 33,
+            "Null Ward": 33
+          }
+        },
+        "every_card_required": {
+          "cards": 5,
+          "passed": true,
+          "required": 5,
+          "spare": []
+        },
+        "natural_openers_doomed": {
+          "openers": 4,
+          "passed": true
+        }
+      },
+      "passed": true,
+      "public_fork_count": 1,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 8
+      },
+      "root_legal_move_count": 29,
+      "world_count": 2
+    },
+    "MX03": {
+      "max_reference_steps": 5,
+      "min_reference_steps": 5,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 3,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 17,
+          "passed": true,
+          "shortest_line": 5,
+          "winning_lines": 24
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 5
+      },
+      "root_legal_move_count": 19,
+      "world_count": 1
+    },
+    "MX04": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "adaptive_required": {
+          "guarantee": 49,
+          "passed": true,
+          "per_world_ceiling": {
+            "Counterspell": 49,
+            "Null Ward": 53
+          }
+        },
+        "every_card_required": {
+          "cards": 5,
+          "passed": true,
+          "required": 5,
+          "spare": []
+        },
+        "natural_openers_doomed": {
+          "openers": 4,
+          "passed": true
+        }
+      },
+      "passed": true,
+      "public_fork_count": 1,
+      "reference_trace_lengths": {
+        "w000": 8,
+        "w001": 9
+      },
+      "root_legal_move_count": 29,
+      "world_count": 2
+    },
+    "MX05": {
+      "max_reference_steps": 8,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 3,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 14,
+          "passed": true,
+          "shortest_line": 8,
+          "winning_lines": 104
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 8
+      },
+      "root_legal_move_count": 12,
+      "world_count": 1
+    },
+    "MX06": {
+      "max_reference_steps": 9,
+      "min_reference_steps": 8,
+      "negative_controls": {
+        "adaptive_required": {
+          "guarantee": 32,
+          "passed": true,
+          "per_world_ceiling": {
+            "Counterspell": 35,
+            "Null Ward": 33
+          }
+        },
+        "every_card_required": {
+          "cards": 5,
+          "passed": true,
+          "required": 4,
+          "spare": [
+            "The Coin"
+          ]
+        },
+        "natural_openers_doomed": {
+          "openers": 4,
+          "passed": true
+        }
+      },
+      "passed": true,
+      "public_fork_count": 2,
+      "reference_trace_lengths": {
+        "w000": 9,
+        "w001": 8
+      },
+      "root_legal_move_count": 29,
+      "world_count": 2
+    },
+    "MX07": {
+      "max_reference_steps": 5,
+      "min_reference_steps": 5,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 2,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 15,
+          "passed": true,
+          "shortest_line": 5,
+          "winning_lines": 16
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 5
+      },
+      "root_legal_move_count": 21,
+      "world_count": 1
+    },
+    "MX08": {
+      "max_reference_steps": 6,
+      "min_reference_steps": 6,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 3,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 4,
+          "passed": true,
+          "shortest_line": 6,
+          "winning_lines": 240
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 6
+      },
+      "root_legal_move_count": 11,
+      "world_count": 1
+    },
+    "MX09": {
+      "max_reference_steps": 6,
+      "min_reference_steps": 6,
+      "negative_controls": {
+        "every_card_required": {
+          "cards": 3,
+          "passed": true
+        },
+        "natural_openers_doomed": {
+          "openers": 3,
+          "passed": true
+        },
+        "slack_zero": {
+          "ceiling": 11,
+          "passed": true,
+          "shortest_line": 6,
+          "winning_lines": 120
+        }
+      },
+      "passed": true,
+      "public_fork_count": 0,
+      "reference_trace_lengths": {
+        "w000": 6
+      },
+      "root_legal_move_count": 13,
+      "world_count": 1
+    }
+  }
+}
