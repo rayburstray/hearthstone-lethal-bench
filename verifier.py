@@ -10,7 +10,7 @@ import sys
 
 from engine import Game, RULES, _CARDS, board, legal_moves, step
 from player import READ_ONLY_TOOLS, execute_tool
-from puzzles import HISTORY_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
+from puzzles import DX_IDS, HISTORY_IDS, PUZZLE_IDS, branch_ids, get_puzzle, make_game
 from history.validation import blind_value, compatible_orders
 
 
@@ -772,6 +772,24 @@ def _history_groups(worlds):
     return list(groups.values())
 
 
+def _check_dx(worlds, traces, forks):
+    """Every remaining deck order and every advertised single secret must be covered."""
+    first = worlds[0]
+    turns = [e['turn'] for e in first.history]
+    require(turns and turns == sorted(turns) and turns[-1] <= first.turn, 'Invalid history timeline.')
+    active = sum(e['type'] == 'secret_play' for e in first.history)
+    require(len(worlds) > 1 and active == len(first.secrets) == (1 if first.secret_pool else 0),
+            'Expected a branching DX checkpoint with at most one secret.')
+    require(all(replace(g, deck=first.deck, secrets=first.secrets) == first for g in worlds),
+            'Unexpected variation outside deck and secrets.')
+    require({(g.deck, g.secrets) for g in worlds} == compatible_orders(first),
+            'Missing or incompatible hidden order.')
+    require(any(len(v) > 1 for v in forks.values()), 'No public fork on the reference policy.')
+    # This checks these particular reference lines, not every possible strategy.
+    require(all(not _fixed_wins(worlds, line) for line in traces),
+            'One reference trace wins in every world.')
+
+
 def verify_puzzle(pid):
     p = get_puzzle(pid)
     worlds = [make_game(pid, b) for b in branch_ids(pid)]
@@ -799,6 +817,9 @@ def verify_puzzle(pid):
         results = controls(p, worlds)
         require(isinstance(results, dict) and bool(results) and all(v is True or isinstance(v, dict) and v.get('passed') is True for v in results.values()), 'Negative controls hook failed.')
     else:
+        if pid in DX_IDS:
+            _check_dx(worlds, traces, forks)
+            results['reference_requires_feedback'] = {'passed': True}
         if controls.get('history_required'):
             results['history_required'] = _history_controls(p, worlds, controls)
         if controls.get('adaptive_required') and len(worlds) > 1:
@@ -828,9 +849,14 @@ def verify_all(puzzle_ids=None):
 
 def main(argv=()):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--history', action='store_true', help='Verify just the optional HX suite.')
+    parser.set_defaults(ids=PUZZLE_IDS)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--history', action='store_const', dest='ids', const=HISTORY_IDS,
+                       help='Verify just the optional HX suite.')
+    group.add_argument('--dx', action='store_const', dest='ids', const=DX_IDS,
+                       help='Verify just the optional DX suite.')
     args = parser.parse_args(argv)
-    certificate = verify_all(HISTORY_IDS if args.history else PUZZLE_IDS)
+    certificate = verify_all(args.ids)
     print(json.dumps(certificate, indent=2, sort_keys=True))
     return 0 if certificate['passed'] else 1
 

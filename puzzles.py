@@ -7,6 +7,7 @@ from itertools import permutations
 from typing import Callable
 
 from engine import Game, HandCard, make_minion, normalize
+import dx
 import history
 
 
@@ -940,3 +941,10 @@ for _pid, (_checkpoints, _policy) in history.CASES.items():
     _worlds = tuple(history.fixtures.worlds(_checkpoints()))
     PUZZLES[_pid] = Puzzle(_pid, history.BRIEFING, _worlds, _policy,
                            starting_deck=_worlds[0].starting_deck, secret_pool=_worlds[0].secret_pool)
+
+DX_IDS = tuple(dx.CASES)
+for _pid, (_checkpoint, _policy, _briefing) in dx.CASES.items():
+    _base = _checkpoint()
+    PUZZLES[_pid] = Puzzle(_pid, _briefing, dx.fixtures.worlds(_base), _policy,
+                           starting_deck=_base.starting_deck, secret_pool=_base.secret_pool,
+                           negative_controls={'adaptive_required': _pid in ('DX01', 'DX02', 'DX03')})

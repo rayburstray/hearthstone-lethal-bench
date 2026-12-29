@@ -34,6 +34,18 @@ python3 -m unittest test_history -v
 
 运行模型时通过 `run.py --puzzles` 显式选择 HX 题号。[题目索引、完整命令与评分方法](history/README.md) 包含逐题的历史遮蔽结果。默认运行、原版证书和已有基线仍覆盖 h01–h09 共 9 题、34 个隐藏世界。
 
+## 可选题组 · [分支斩杀十题](dx/README.md)
+
+[DX01–DX10](dx/README.md) 包含 **10 道题、30 个隐藏世界**。同一题的初始盘面和公开历史相同，未抽到的牌序或尚未揭示的奥秘可能不同。例如 [DX03](dx/DX03.md) 中，两种牌序各自都可能遇到法术反制或 Null Ward，四种组合都赢才得分。
+
+```bash
+python3 player.py DX03
+python3 verifier.py --dx
+python3 -m unittest test_dx -v
+```
+
+运行模型时用 `run.py --puzzles` 指定 DX 题号，完整命令和验证范围见[题组说明](dx/README.md)。默认评测仍为 h01–h09。
+
 ## 工具接口（`player.py`）
 
 1. `view_board()`：查看当前场面（含站位 `pos`、不含隐藏 `play_order`/`deck`/`secrets`）、手牌与精确 `legal_moves`。
